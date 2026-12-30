@@ -77,7 +77,7 @@ Requires Python 3.11, Docker Desktop, Tesseract (on PATH) and a Gemini API key.
     uvicorn app.api.main:create_app --factory
     streamlit run frontend/app.py   # second terminal
 
-API docs: http://127.0.0.1:8000/docs
+
 
 ## Tests and evaluation
     pytest
